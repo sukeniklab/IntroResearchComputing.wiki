@@ -1,4 +1,4 @@
-In a terminal window, us the following command to gain access to OrangeGrid: 
+In a terminal window, use the following command to gain access to OrangeGrid: 
 
 ```
 ssh {username}@its-og-loginX.syr.edu 
