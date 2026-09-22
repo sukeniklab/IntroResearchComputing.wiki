@@ -26,6 +26,7 @@
 <summary><strong>Running Jobs on OrangeGrid</strong></summary>
 
 - [Setting up the VPN to access OrangeGrid](https://su-jsm.atlassian.net/wiki/spaces/ITHELP/pages/159940977/Azure+VPN)
+- [[Signing in|Logging-on]]
 - [[Installing conda|Installing-Conda]]
 - [[Anatomy of submission files|Submitting-a-Job]]
   - [[The .sub File|Submitting-a-Job#anatomy-of-a-sub-file]]
